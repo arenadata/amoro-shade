@@ -20,23 +20,23 @@ under the License.
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.apache.amoro</groupId>
+        <groupId>io.arenadata.amoro</groupId>
         <artifactId>amoro-shade</artifactId>
-        <version>0.8-SNAPSHOT</version>
+        <version>0.8.1.1-4.2.0-0-dev1</version>
     </parent>
 
     <artifactId>amoro-shade-zookeeper-3</artifactId>
     <name>amoro-shade-zookeeper-3</name>
-    <version>${zookeeper.version}-0.8-SNAPSHOT</version>
+    <version>${zookeeper.version}-0.8.1.1-4.2.0-0-dev1</version>
 
     <properties>
-        <zookeeper.version>3.9.1</zookeeper.version>
-        <curator.version>5.7.0</curator.version>
+        <zookeeper.version>3.8.4.1-4.2.0-0-dev1</zookeeper.version>
+        <curator.version>5.8.0</curator.version>
     </properties>
 
     <dependencies>
         <dependency>
-            <groupId>org.apache.zookeeper</groupId>
+            <groupId>io.arenadata.zookeeper</groupId>
             <artifactId>zookeeper</artifactId>
             <version>${zookeeper.version}</version>
             <exclusions>
@@ -117,7 +117,7 @@ under the License.
                     <artifactId>slf4j-api</artifactId>
                 </exclusion>
                 <exclusion>
-                    <groupId>org.apache.zookeeper</groupId>
+                    <groupId>io.arenadata.zookeeper</groupId>
                     <artifactId>zookeeper</artifactId>
                 </exclusion>
             </exclusions>

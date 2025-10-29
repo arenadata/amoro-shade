@@ -21,9 +21,9 @@ under the License.
     <modelVersion>4.0.0</modelVersion>
 
     <parent>
-        <groupId>org.apache.amoro</groupId>
+        <groupId>io.arenadata.amoro</groupId>
         <artifactId>amoro-shade-jackson-parent</artifactId>
-        <version>2.14.2-0.8-SNAPSHOT</version>
+        <version>2.14.2-0.8.1.1-4.2.0-0-dev1</version>
     </parent>
 
     <artifactId>amoro-shade-jackson-module-jsonSchema-2</artifactId>
