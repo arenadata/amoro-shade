@@ -22,21 +22,34 @@ under the License.
     <parent>
         <groupId>io.arenadata.amoro</groupId>
         <artifactId>amoro-shade</artifactId>
-        <version>0.8.1.1-4.2.0-0-dev1</version>
+        <version>0.8.1.2-4.5.0-0</version>
     </parent>
 
     <artifactId>amoro-shade-zookeeper-3</artifactId>
     <name>amoro-shade-zookeeper-3</name>
-    <version>${zookeeper.version}-0.8.1.1-4.2.0-0-dev1</version>
+    <version>${zookeeper.version}-0.8.1.2-4.5.0-0</version>
 
     <properties>
-        <zookeeper.version>3.8.4.1-4.2.0-0-dev1</zookeeper.version>
-        <curator.version>5.8.0</curator.version>
+        <zookeeper.version>3.9.5.3-4.5.0-3</zookeeper.version>
+        <curator.version>5.9.0.3-4.5.0-3</curator.version>
+        <netty.version>4.1.137.Final</netty.version>
     </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>io.netty</groupId>
+                <artifactId>netty-bom</artifactId>
+                <version>${netty.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 
     <dependencies>
         <dependency>
-            <groupId>io.arenadata.zookeeper</groupId>
+            <groupId>org.apache.zookeeper</groupId>
             <artifactId>zookeeper</artifactId>
             <version>${zookeeper.version}</version>
             <exclusions>
@@ -89,11 +102,6 @@ under the License.
                 <exclusion>
                     <!-- supposedly not required -->
                     <groupId>com.google.guava</groupId>
-                    <artifactId>failureaccess</artifactId>
-                </exclusion>
-                <exclusion>
-                    <!-- supposedly not required -->
-                    <groupId>com.google.guava</groupId>
                     <artifactId>listenablefuture</artifactId>
                 </exclusion>
                 <exclusion>
@@ -117,7 +125,7 @@ under the License.
                     <artifactId>slf4j-api</artifactId>
                 </exclusion>
                 <exclusion>
-                    <groupId>io.arenadata.zookeeper</groupId>
+                    <groupId>org.apache.zookeeper</groupId>
                     <artifactId>zookeeper</artifactId>
                 </exclusion>
             </exclusions>
