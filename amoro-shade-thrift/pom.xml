@@ -22,12 +22,12 @@ under the License.
     <parent>
         <groupId>io.arenadata.amoro</groupId>
         <artifactId>amoro-shade</artifactId>
-        <version>0.8.1.1-4.2.0-0-dev1</version>
+        <version>0.8.1.2-4.5.0-0</version>
     </parent>
 
     <artifactId>amoro-shade-thrift</artifactId>
     <name>amoro-shade-thrift</name>
-    <version>${thrift.version}-0.8.1.1-4.2.0-0-dev1</version>
+    <version>${thrift.version}-0.8.1.2-4.5.0-0</version>
 
     <dependencies>
         <dependency>

@@ -35,7 +35,7 @@ under the License.
     </modules>
     <groupId>io.arenadata.amoro</groupId>
     <name>amoro-shade</name>
-    <version>0.8.1.1-4.2.0-0-dev1</version>
+    <version>0.8.1.2-4.5.0-0</version>
     <packaging>pom</packaging>
 
     <url>https://amoro.apache.org</url>
@@ -55,6 +55,13 @@ under the License.
         <developerConnection>scm:git:https://gitbox.apache.org/repos/asf/amoro-shade.git</developerConnection>
     </scm>
 
+    <repositories>
+        <repository>
+            <id>arenadata-public</id>
+            <url>https://maven.arenadata.io/arenadata</url>
+        </repository>
+    </repositories>
+
     <pluginRepositories>
         <pluginRepository>
             <!-- Allows exec-maven-plugin to resolve snapshot plugin dependencies -->
@@ -66,8 +73,8 @@ under the License.
 
     <properties>
         <shading.prefix>org.apache.amoro.shade</shading.prefix>
-        <guava.version>32.1.1-jre</guava.version>
-        <thrift.version>0.20.0</thrift.version>
+        <guava.version>33.7.2-jre</guava.version>
+        <thrift.version>0.25.0</thrift.version>
     </properties>
 
     <profiles>
@@ -145,7 +152,7 @@ under the License.
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-shade-plugin</artifactId>
-                    <version>3.1.1</version>
+                    <version>3.6.2</version>
                     <configuration>
                         <filters combine.children="append">
                             <filter>
@@ -183,6 +190,10 @@ under the License.
                             <configuration>
                                 <!-- The least invasive mode that effectively only resolves variables -->
                                 <flattenMode>resolveCiFriendliesOnly</flattenMode>
+                                <!-- Preserve the dependencies left in the POM by the Shade plugin. -->
+                                <pomElements>
+                                    <dependencies>expand</dependencies>
+                                </pomElements>
                                 <!-- By default, the resulting pom is written into the modules base directory to work around MNG-6405.
                                     We aren't affected, so we use the proper location. -->
                                 <outputDirectory>${project.build.directory}</outputDirectory>
