@@ -22,12 +22,12 @@ under the License.
     <parent>
         <groupId>org.apache.amoro</groupId>
         <artifactId>amoro-shade</artifactId>
-        <version>0.8.1.2-4.5.0-1</version>
+        <version>0.8.1.3-4.6.0-0-SNAPSHOT</version>
     </parent>
 
     <artifactId>amoro-shade-guava-32</artifactId>
     <name>amoro-shade-guava-32</name>
-    <version>${guava.version}-0.8.1.2-4.5.0-1</version>
+    <version>${guava.version}-0.8.1.3-4.6.0-0-SNAPSHOT</version>
 
     <dependencies>
         <dependency>
